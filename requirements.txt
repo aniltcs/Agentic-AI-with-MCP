@@ -5,3 +5,4 @@ langgraph
 langchain-core
 langchain
 langchain-community
+langchain-openai

@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"Exa Search": {
+			"type": "http",
+			"url": "https://mcp.exa.ai/mcp"
+		}
+	},
+	"inputs": []
+}
